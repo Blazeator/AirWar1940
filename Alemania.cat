@@ -1,0 +1,1487 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue library="false" id="c08c-bf39-068e-14a5" name="Alemania" gameSystemId="sys-fca2-c182-8235-e440" gameSystemRevision="1" revision="1" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <forceEntries>
+    <forceEntry name="Luftwaffe" id="d494-5356-401d-bb7a" hidden="false">
+      <categoryLinks>
+        <categoryLink name="Cazas" hidden="false" id="df01-b8d0-3e2c-02bb" targetId="ad4d-e91f-087c-500e"/>
+        <categoryLink name="Bombarderos" hidden="false" id="9f47-0505-9087-6ee2" targetId="255d-9181-67a7-18e6"/>
+        <categoryLink name="Cazabombarderos" hidden="false" id="b216-d955-3670-676e" targetId="9672-54f1-abfa-f586"/>
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry type="model" import="true" name="Dornier Do-17E" hidden="false" id="4e93-536c-5fe8-a4fa">
+      <categoryLinks>
+        <categoryLink targetId="255d-9181-67a7-18e6" id="f752-aef6-2030-e753" primary="true" name="Bombarderos"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Arma Babor" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="b2f5-326c-2728-0de1">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º babor</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Estribor" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="df0a-d0f0-14b9-f74a">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º estribor</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="7eca-64ba-940c-d2d7">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º frontal</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Trasera" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="36ad-9603-dbd6-ee17">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">2x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Dornier Do-17E" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="fd17-d468-7a82-552b">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">9</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">L</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+0</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">8</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">M</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="decrement" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Carga Pesada" hidden="false" id="5b31-30fe-f807-6ec8" type="selectionEntryGroup" targetId="f217-083f-a247-0525" sortIndex="2">
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="500 lb x4" hidden="false" id="abf9-6fdd-992f-5331">
+              <infoLinks>
+                <infoLink name="Bomba 500 lb" id="b166-2140-1b0d-3073" hidden="false" type="profile" targetId="a4d5-d91c-c79a-f826">
+                  <modifiers>
+                    <modifier type="set" value="x4" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="100 lb x20" hidden="false" id="b3dd-de7d-a5ae-a348">
+              <infoLinks>
+                <infoLink name="Bomba 100 lb" id="70e0-988d-b337-9d3d" hidden="false" type="profile" targetId="7d79-c9eb-c6c5-9169">
+                  <modifiers>
+                    <modifier type="set" value="x20" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </entryLink>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="651a-00c8-5a53-32c8" type="selectionEntryGroup" targetId="367a-0175-d961-886a" sortIndex="1"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Focke-Wulf Fw-190A-8" hidden="false" id="7e47-cafe-5c8a-82c3">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="9af5-b4f0-91a8-574e" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Focke-Wulf Fw-190A-8" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="7804-a4f3-3eb8-bd21">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">14</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">4</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">M</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">6</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="2x HMG" id="155e-4052-2147-512a" hidden="false" type="profile" targetId="2c8a-8ef9-9ab3-ccc0"/>
+        <infoLink name="2x 20 mm" id="1a48-faa3-c8a0-21d1" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="b540-130e-d1b2-ea8b" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Focke-Wulf Fw-190D" hidden="false" id="3a43-bb4a-4016-14ee">
+      <categoryLinks>
+        <categoryLink name="Cazas" hidden="false" id="7bd3-788d-a9c7-3a14" targetId="ad4d-e91f-087c-500e" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Focke-Wulf Fw-190D" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="6c0f-e733-773b-7ba2">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">15</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">4</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">M</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">6</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="2x HMG" id="23b8-052a-32bb-759f" hidden="false" type="profile" targetId="2c8a-8ef9-9ab3-ccc0"/>
+        <infoLink name="2x 20 mm" id="2e2e-2de9-e835-0bd9" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="7cd7-c5e0-8e82-8520" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga Ligera" hidden="false" id="ccad-1c40-4648-33c9" type="selectionEntryGroup" targetId="3808-052a-9ea9-815c">
+          <entryLinks>
+            <entryLink import="true" name="2x AA Rocket Salvo" hidden="false" id="286c-b079-3b1f-3ef9" type="selectionEntry" targetId="ea60-0c97-0df3-8051"/>
+          </entryLinks>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Heinkel He-111 H2" hidden="false" id="5f1b-6f3b-0ed0-5d61">
+      <categoryLinks>
+        <categoryLink name="Bombarderos" hidden="false" id="d5dc-b55c-f0a9-bf77" targetId="255d-9181-67a7-18e6" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Heinkel He-111 H2" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="842b-5e42-7d52-4ef3">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">9</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">L</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">11</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">M</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+        <profile name="Arma Babor" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="9886-b044-18af-441b">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º babor</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Estribor" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="eb10-f23f-770b-f635">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º estribor</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="178d-070e-0eb1-1d4e">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x 20 mm</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">2d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º frontal</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="adb5-be96-6147-b66a">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Ventral" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="d733-8cf8-b368-27ee">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Carga Pesada" hidden="false" id="b27a-136f-50e9-4196" type="selectionEntryGroup" targetId="f217-083f-a247-0525">
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="500 lb x8" hidden="false" id="4c08-2c9d-7f76-3f5b">
+              <infoLinks>
+                <infoLink name="Bomba 500 lb" id="737b-a74e-ce5d-8720" hidden="false" type="profile" targetId="a4d5-d91c-c79a-f826">
+                  <modifiers>
+                    <modifier type="set" value="x8" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </entryLink>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="9507-9d1d-d4b6-c3d1" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Heinkel He-177" hidden="false" id="d40f-24d4-0d9b-ff49">
+      <categoryLinks>
+        <categoryLink name="Bombarderos" hidden="false" id="ea3c-33f0-1eca-4e3b" targetId="255d-9181-67a7-18e6" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Heinkel He-177" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="1525-caff-50e3-8533">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">10</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">L</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+0</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">17</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">L</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+        <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="2700-afc0-203f-8882">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">180º frontal</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Torreta Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="0c30-81ac-8b4c-a992">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">2x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">2d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">360º</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Trasera" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="915b-e61f-b116-f6ff">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Torreta Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="d081-064f-9d66-64af">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">360º</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Carga Pesada" hidden="false" id="03f9-ac86-de5f-faee" type="selectionEntryGroup" targetId="f217-083f-a247-0525">
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="x48 100 lb" hidden="false" id="58b0-5435-1abb-e555">
+              <infoLinks>
+                <infoLink name="Bomba 100 lb" id="7ac6-9f04-c6ca-4d5a" hidden="false" type="profile" targetId="7d79-c9eb-c6c5-9169">
+                  <modifiers>
+                    <modifier type="set" value="x48" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="5500 lb x1" hidden="false" id="cde7-397c-cdb8-024b">
+              <infoLinks>
+                <infoLink name="Bomba 5500 lb" id="625d-9d00-3ef0-7aa8" hidden="false" type="profile" targetId="8ee9-3a99-9b3b-714e"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="x12 500 lb" hidden="false" id="1c78-65ea-7e10-68b9">
+              <infoLinks>
+                <infoLink name="Bomba 500 lb" id="f799-bdc5-797d-50f6" hidden="false" type="profile" targetId="a4d5-d91c-c79a-f826">
+                  <modifiers>
+                    <modifier type="set" value="x12" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="1000 lb x6" hidden="false" id="abe7-f050-5bd3-fa53">
+              <infoLinks>
+                <infoLink name="Bomba 1000 lb" id="4861-159b-77a1-d6b2" hidden="false" type="profile" targetId="94eb-b6c9-9c36-d6d9">
+                  <modifiers>
+                    <modifier type="set" value="x6" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="4000 lb x2" hidden="false" id="1058-2a0d-c8f7-145c">
+              <infoLinks>
+                <infoLink name="Bomba 4000 lb" id="2842-cb30-9510-b679" hidden="false" type="profile" targetId="42a8-1cc0-4318-953b">
+                  <modifiers>
+                    <modifier type="set" value="x2" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="1000 lb x10" hidden="false" id="af6c-a942-b7a0-3718">
+              <infoLinks>
+                <infoLink name="Bomba 1000 lb" id="dc4f-17a5-a523-f807" hidden="false" type="profile" targetId="94eb-b6c9-9c36-d6d9">
+                  <modifiers>
+                    <modifier type="set" value="x10" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="2000 lb x2 + 4000 lb x2" hidden="false" id="d7de-0905-1a20-9e99">
+              <infoLinks>
+                <infoLink name="Bomba 2000 lb" id="aebb-e6eb-91b1-c117" hidden="false" type="profile" targetId="7550-fafd-2bb6-fe99">
+                  <modifiers>
+                    <modifier type="set" value="x2" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+                <infoLink name="Bomba 4000 lb" id="d55b-f3dd-cc07-31b4" hidden="false" type="profile" targetId="42a8-1cc0-4318-953b">
+                  <modifiers>
+                    <modifier type="set" value="x2" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="2000 lb x6" hidden="false" id="6354-680c-e4cb-1cb7">
+              <infoLinks>
+                <infoLink name="Bomba 2000 lb" id="f44f-0e0b-0566-3cf7" hidden="false" type="profile" targetId="7550-fafd-2bb6-fe99">
+                  <modifiers>
+                    <modifier type="set" value="x6" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="FX-1400 x3" hidden="false" id="2fef-0141-9d68-2de3">
+              <infoLinks>
+                <infoLink name="FX-1400" id="f274-d184-de1c-b959" hidden="false" type="profile" targetId="4150-614e-3831-c6c2">
+                  <modifiers>
+                    <modifier type="set" value="x3" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Hs-293 x3" hidden="false" id="4975-cd89-d12d-9904">
+              <infoLinks>
+                <infoLink name="Hs-293" id="0aa6-bead-63ce-1bf9" hidden="false" type="profile" targetId="522a-093a-78d7-cb25">
+                  <modifiers>
+                    <modifier type="set" value="x3" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Hs-293 x2 + 1000 lb x2" hidden="false" id="44ff-32fa-8d52-417d">
+              <infoLinks>
+                <infoLink name="Hs-293" id="a8c6-5177-8917-c14f" hidden="false" type="profile" targetId="522a-093a-78d7-cb25">
+                  <modifiers>
+                    <modifier type="set" value="x2" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+                <infoLink name="Bomba 1000 lb" id="f82f-20e4-0b82-4ffb" hidden="false" type="profile" targetId="94eb-b6c9-9c36-d6d9">
+                  <modifiers>
+                    <modifier type="set" value="x2" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="Torpedo x2" hidden="false" id="9619-2ab5-9284-a76f">
+              <infoLinks>
+                <infoLink name="Torpedo" id="e5a4-5765-dc81-599f" hidden="false" type="profile" targetId="e1e6-7b73-13d2-b573">
+                  <modifiers>
+                    <modifier type="set" value="x2" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </entryLink>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="cef7-ad60-3f10-d29f" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Junkers Ju-52" hidden="false" id="a0b9-f41c-d6ff-a9a3">
+      <categoryLinks>
+        <categoryLink name="Bombarderos" hidden="false" id="81b8-171d-e5ab-b334" targetId="255d-9181-67a7-18e6" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Junkers Ju-52" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="1163-d0ed-c79c-4417">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">6</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">L</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+0</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">9</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">M</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+        <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="ca09-9187-31ac-d9f1">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">180º trasero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="9b7a-250b-35b3-cbbb" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Junkers Ju-87D" hidden="false" id="ed2e-de9b-b3e8-f021">
+      <categoryLinks>
+        <categoryLink targetId="9672-54f1-abfa-f586" id="fd96-1447-40b5-370d" primary="true" name="Cazabombarderos"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Junkers Ju-87D" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="33cd-e9ff-075e-1bc3">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">6</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">E</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">9</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+        <profile name="Arma Trasera" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="8624-7ec0-f15c-cd5f">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">2x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="2x MG" id="e939-ee39-3eda-8f85" hidden="false" type="profile" targetId="d129-6d57-c51b-40d8"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Carga Pesada" hidden="false" id="1021-38c4-099e-7670" type="selectionEntryGroup" targetId="f217-083f-a247-0525">
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="1000 lb" hidden="false" id="0c77-5d9a-4e9a-58de">
+              <infoLinks>
+                <infoLink name="Bomba 1000 lb" id="ffa3-9b20-5b6a-5441" hidden="false" type="profile" targetId="94eb-b6c9-9c36-d6d9"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="2000 lb" hidden="false" id="f5d9-ebc8-5484-caef">
+              <infoLinks>
+                <infoLink name="Bomba 2000 lb" id="0591-e07a-c799-421e" hidden="false" type="profile" targetId="7550-fafd-2bb6-fe99"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="1000 lb x1 + 100 lb x4" hidden="false" id="6a7d-7dda-1644-807b">
+              <infoLinks>
+                <infoLink name="Bomba 100 lb" id="e2b4-4dad-cc18-0e3e" hidden="false" type="profile" targetId="7d79-c9eb-c6c5-9169">
+                  <modifiers>
+                    <modifier type="set" value="x4" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+                <infoLink name="Bomba 1000 lb" id="40f2-7440-be6a-e9f8" hidden="false" type="profile" targetId="94eb-b6c9-9c36-d6d9"/>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="2000 lb x1 + 100 lb x4" hidden="false" id="797e-87d8-adfb-da0e">
+              <infoLinks>
+                <infoLink name="Bomba 100 lb" id="6c15-e253-2571-de51" hidden="false" type="profile" targetId="7d79-c9eb-c6c5-9169">
+                  <modifiers>
+                    <modifier type="set" value="x4" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+                <infoLink name="Bomba 2000 lb" id="4e02-fc73-6d6b-fb68" hidden="false" type="profile" targetId="7550-fafd-2bb6-fe99"/>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </entryLink>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="ce33-e192-06fb-feb9" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Junkers Ju-88 A4" hidden="false" id="6da7-0e13-3999-4408">
+      <categoryLinks>
+        <categoryLink name="Bombarderos" hidden="false" id="d3ad-72d3-409e-c53c" targetId="255d-9181-67a7-18e6" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Junkers Ju-88 A4" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="73cd-319b-5af7-8ce9">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">11</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">L</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">11</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">M</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+        <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="28b9-fc25-65fa-f4af">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º frontal</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Ventral" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="552c-41a6-f40f-a4bc">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="7055-c3f0-3fb6-8ed4">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">2x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Carga Pesada" hidden="false" id="8151-6774-1b7c-7228" type="selectionEntryGroup" targetId="f217-083f-a247-0525">
+          <selectionEntries>
+            <selectionEntry type="upgrade" import="true" name="1000 lb x6" hidden="false" id="71c1-5870-03b8-bc67">
+              <infoLinks>
+                <infoLink name="Bomba 1000 lb" id="cc00-0fce-690e-4f1d" hidden="false" type="profile" targetId="94eb-b6c9-9c36-d6d9">
+                  <modifiers>
+                    <modifier type="set" value="x6" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+            <selectionEntry type="upgrade" import="true" name="500 lb x12" hidden="false" id="bec8-5f40-273a-75c3">
+              <infoLinks>
+                <infoLink name="Bomba 500 lb" id="4d51-f98a-a192-0e5c" hidden="false" type="profile" targetId="a4d5-d91c-c79a-f826">
+                  <modifiers>
+                    <modifier type="set" value="x12" field="annotation"/>
+                  </modifiers>
+                </infoLink>
+              </infoLinks>
+            </selectionEntry>
+          </selectionEntries>
+        </entryLink>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="8a71-bf5a-e411-d546" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Messerschmitt Bf-109D" hidden="false" id="99a9-058f-b0d4-0729">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="e48b-df1a-6141-beec" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Messerschmitt Bf-109D" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="3362-6993-962a-c76b">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">12</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">H</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="4x MG" id="9fed-1b08-32b7-5368" hidden="false" type="profile" targetId="3e37-3d53-0fa4-c813"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="535c-8462-c5c5-574a" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Messerschmitt Bf-109E" hidden="false" id="092d-aa69-e2cf-faed">
+      <categoryLinks>
+        <categoryLink name="Cazas" hidden="false" id="3c24-ee50-bb1a-4c3a" targetId="ad4d-e91f-087c-500e" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Messerschmitt Bf-109E" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="c0c3-6a65-27c3-3a7f">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">12</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">H</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="2x MG" id="edb2-8ee3-4efd-7b71" hidden="false" type="profile" targetId="d129-6d57-c51b-40d8"/>
+        <infoLink name="2x 20 mm" id="a4cc-fc4b-68e3-c7eb" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="7672-3d99-1a96-5781" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Messerschmitt Bf-109G" hidden="false" id="4a7a-d61a-f3c1-934b">
+      <categoryLinks>
+        <categoryLink name="Cazas" hidden="false" id="3031-9c31-2ba8-a896" targetId="ad4d-e91f-087c-500e" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Messerschmitt Bf-109G" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="7649-4241-8dec-75f6">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">14</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">4</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">M</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="2x HMG" id="db2e-7bd1-1e30-f017" hidden="false" type="profile" targetId="2c8a-8ef9-9ab3-ccc0"/>
+        <infoLink name="1x 30 mm" id="5f78-e4f3-da5d-2edf" hidden="false" type="profile" targetId="36a1-32c9-b373-a6ea"/>
+        <infoLink name="2x 20 mm" id="0b4c-baad-d9c1-cbcc" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="851a-4e52-8a08-f9c5" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga Ligera" hidden="false" id="f511-b140-3431-1c2a" type="selectionEntryGroup" targetId="3808-052a-9ea9-815c">
+          <entryLinks>
+            <entryLink import="true" name="2x AA Rocket Salvo" hidden="false" id="3438-fb2f-b032-95c6" type="selectionEntry" targetId="ea60-0c97-0df3-8051"/>
+          </entryLinks>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Messerschmitt Bf-109K" hidden="false" id="ad02-0142-133b-e072">
+      <categoryLinks>
+        <categoryLink name="Cazas" hidden="false" id="639c-d19f-5d8d-9b63" targetId="ad4d-e91f-087c-500e" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Messerschmitt Bf-109K" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="45e3-683a-cb5b-b3d0">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">14</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">4</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">M</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="2x HMG" id="1399-5694-ab4b-09e1" hidden="false" type="profile" targetId="2c8a-8ef9-9ab3-ccc0"/>
+        <infoLink name="1x 30 mm" id="5bd3-0a96-229d-2859" hidden="false" type="profile" targetId="36a1-32c9-b373-a6ea"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="0f96-f383-e7d5-27ef" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga Ligera" hidden="false" id="5818-2ef2-1692-6093" type="selectionEntryGroup" targetId="3808-052a-9ea9-815c">
+          <entryLinks>
+            <entryLink import="true" name="2x AA Rocket Salvo" hidden="false" id="b49a-56c3-9e80-cecf" type="selectionEntry" targetId="ea60-0c97-0df3-8051"/>
+          </entryLinks>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Messerschmitt Bf-109T" hidden="false" id="f429-b76f-f31f-fe98">
+      <categoryLinks>
+        <categoryLink name="Cazas" hidden="false" id="5300-b39a-25b1-f892" targetId="ad4d-e91f-087c-500e" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Messerschmitt Bf-109T" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="ebc7-2cd5-c5b0-5e4a">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">12</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">H</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="2x 20 mm" id="0652-e383-949d-8294" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+        <infoLink name="2x MG" id="31a0-12b8-3945-7e2b" hidden="false" type="profile" targetId="d129-6d57-c51b-40d8"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="ff4c-385f-4ed8-f6b7" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Messerschmitt Bf-110C" hidden="false" id="4cb1-f080-a976-625b">
+      <profiles>
+        <profile name="Messerschmitt Bf-110C" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="8f2b-f9be-349b-8684">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">12</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">E</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">7</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+        <profile name="Arma Trasera" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="fcd7-1101-b09e-2212">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="2x 20 mm" id="91d7-5770-130f-749b" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+        <infoLink name="4x MG" id="11b2-b3f3-1764-93c4" hidden="false" type="profile" targetId="3e37-3d53-0fa4-c813"/>
+      </infoLinks>
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="fd08-139d-64ed-87b7" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="680b-924c-ff18-4427" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Messerschmitt Me-262A" hidden="false" id="1c7b-470b-cbd2-2440">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="b6a1-5611-fae0-8e10" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Messerschmitt Me-262A" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="ca14-6b73-a7b5-8262">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">19</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">5</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">L</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">HP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">J</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">J</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">7</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <modifierGroups>
+                <modifierGroup type="and">
+                  <comment>Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="increment" value="1" field="06a3-9de4-3b72-cd6c"/>
+                    <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
+                    <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
+                    <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
+                    <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
+                    <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
+                    <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
+                    <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
+                    <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
+                    <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
+                      <comment>APAÑO</comment>
+                    </modifier>
+                    <modifier type="set" value="Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditions>
+                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
+                  </conditions>
+                </modifierGroup>
+                <modifierGroup type="and">
+                  <comment>Ligeramente Cargado</comment>
+                  <modifiers>
+                    <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
+                    <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
+                  </modifiers>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </modifierGroup>
+              </modifierGroups>
+              <comment>Modificador Datos Avion</comment>
+            </modifierGroup>
+          </modifierGroups>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="4x 30 mm" id="1d41-656e-5571-9b93" hidden="false" type="profile" targetId="5ce4-6cab-1be0-999a"/>
+      </infoLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="6cca-5014-aced-b42d" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga Ligera" hidden="false" id="f3ef-0cca-e597-189b" type="selectionEntryGroup" targetId="3808-052a-9ea9-815c">
+          <entryLinks>
+            <entryLink import="true" name="2x AA Rocket Salvo" hidden="false" id="17d6-32f4-e4c4-e59d" type="selectionEntry" targetId="ea60-0c97-0df3-8051"/>
+          </entryLinks>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>
