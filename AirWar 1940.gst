@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="sys-fca2-c182-8235-e440" name="AirWar 1940" battleScribeVersion="2.03" revision="1" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema" library="false">
+<gameSystem id="sys-fca2-c182-8235-e440" name="AirWar 1940" battleScribeVersion="2.03" revision="2" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema" library="false">
   <categoryEntries>
     <categoryEntry name="Bombarderos" id="255d-9181-67a7-18e6" hidden="false">
       <modifierGroups>
@@ -97,54 +97,6 @@
         </modifierGroup>
       </modifierGroups>
     </categoryEntry>
-    <categoryEntry name="Hidroaviones" id="b3d1-e999-df29-bb73" hidden="false">
-      <modifierGroups>
-        <modifierGroup type="and">
-          <modifierGroups>
-            <modifierGroup type="and">
-              <comment>Cargado</comment>
-              <modifiers>
-                <modifier type="decrement" value="2" field="8fa4-b453-0684-a74b"/>
-                <modifier type="decrement" value="1" field="06a3-9de4-3b72-cd6c"/>
-                <modifier type="replace" value="LP" field="cac6-777c-4dd6-77fa" join="/" arg="MP"/>
-                <modifier type="replace" value="MP" field="cac6-777c-4dd6-77fa" join="/" arg="HP" position="0"/>
-                <modifier type="replace" value="L" field="92e8-b264-2d67-38d2" join="/" arg="M" position="0"/>
-                <modifier type="replace" value="M" field="92e8-b264-2d67-38d2" join="/" arg="H" position="0"/>
-                <modifier type="replace" value="H" field="92e8-b264-2d67-38d2" join="/" arg="E" position="0"/>
-                <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" join="/" arg="HBT"/>
-                <modifier type="replace" value="+1" field="6d83-d537-888a-1447" join="/" arg="+2" position="0"/>
-                <modifier type="replace" value="+2" field="6d83-d537-888a-1447" join="/" arg="+3" position="0"/>
-                <modifier type="replace" value="+0" field="1b5c-0f4d-4400-e430" join="/" arg="+1" position="0"/>
-                <modifier type="replace" value="+1" field="1b5c-0f4d-4400-e430" join="/" arg="+2" position="0"/>
-                <modifier type="replace" value="+2" field="1b5c-0f4d-4400-e430" join="/" arg="+3" position="0"/>
-                <modifier type="replace" value="E" field="92e8-b264-2d67-38d2" arg="MBT">
-                  <comment>APAÑO</comment>
-                </modifier>
-                <modifier type="set" value="Cargado" field="annotation"/>
-              </modifiers>
-              <conditions>
-                <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="f217-083f-a247-0525" shared="true"/>
-              </conditions>
-            </modifierGroup>
-            <modifierGroup type="and">
-              <comment>Ligeramente Cargado</comment>
-              <modifiers>
-                <modifier type="decrement" value="1" field="8fa4-b453-0684-a74b"/>
-                <modifier type="set" value="Ligeramente Cargado" field="annotation"/>
-              </modifiers>
-              <conditionGroups>
-                <conditionGroup type="or">
-                  <conditions>
-                    <condition type="atLeast" value="1" field="selections" scope="root-entry" childId="3808-052a-9ea9-815c" shared="true"/>
-                  </conditions>
-                </conditionGroup>
-              </conditionGroups>
-            </modifierGroup>
-          </modifierGroups>
-          <comment>Modificador Datos Avion</comment>
-        </modifierGroup>
-      </modifierGroups>
-    </categoryEntry>
     <categoryEntry name="Cazabombarderos" id="9672-54f1-abfa-f586" hidden="false">
       <modifierGroups>
         <modifierGroup type="and">
@@ -193,6 +145,8 @@
         </modifierGroup>
       </modifierGroups>
     </categoryEntry>
+    <categoryEntry name="Armas Tierra-Aire" id="728b-f2f1-ae5e-49f8" hidden="false"/>
+    <categoryEntry name="Objetivos Terrestres" id="22a7-4246-e8ff-7cf6" hidden="false"/>
   </categoryEntries>
   <profileTypes>
     <profileType name="Aeronave" id="284a-f5f9-aaf4-eff8" hidden="false" kind="model" sortIndex="1">
@@ -226,7 +180,7 @@
         <characteristicType name="Daño" id="d8ef-9601-b157-a5f9"/>
       </characteristicTypes>
     </profileType>
-    <profileType name="Armas Aire-Tierra" id="2fae-70d1-c05c-0e09" hidden="false" sortIndex="5">
+    <profileType name="Armas Aire-Tierra" id="2fae-70d1-c05c-0e09" hidden="false" sortIndex="6">
       <characteristicTypes>
         <characteristicType name="Clase" id="be6a-4b68-7253-e49f"/>
         <characteristicType name="Rango" id="4af2-67c8-d2e0-6b7a"/>
@@ -236,7 +190,7 @@
         <characteristicType name="Daño" id="4c82-a51a-2c07-f53c"/>
       </characteristicTypes>
     </profileType>
-    <profileType name="Armas Tierra-Aire" id="be8c-42e1-91aa-bbcd" hidden="false" sortIndex="6">
+    <profileType name="Armas Tierra-Aire" id="be8c-42e1-91aa-bbcd" hidden="false" sortIndex="7">
       <characteristicTypes>
         <characteristicType name="Rango" id="2e87-2fe0-d02c-c139"/>
         <characteristicType name="Impacto" id="4c46-b5dd-4cef-e8b8"/>
@@ -248,6 +202,13 @@
       <characteristicTypes>
         <characteristicType name="Modificador de Habilidad" id="730c-f4e8-5b77-eb49"/>
         <characteristicType name="Modificador Dados de Armas" id="90d0-084e-0aad-928e"/>
+      </characteristicTypes>
+    </profileType>
+    <profileType name="Objetivo Terrestre" id="5886-8293-ad75-99c4" hidden="false" sortIndex="5">
+      <characteristicTypes>
+        <characteristicType name="Clase" id="02d4-600a-4e49-e21b"/>
+        <characteristicType name="DP" id="4c88-5e42-0ffd-d4ba"/>
+        <characteristicType name="Representa..." id="c869-9859-df36-b2b8"/>
       </characteristicTypes>
     </profileType>
   </profileTypes>
@@ -550,94 +511,6 @@
         <characteristic name="Daño" typeId="4c82-a51a-2c07-f53c">2d10</characteristic>
       </characteristics>
     </profile>
-    <profile name="HMG" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="124b-6707-6e32-149b">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">4&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d4</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb">Solo ataca objetivos a Baja Altitud</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="LMG" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="3922-00a9-05a0-2327">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">3&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">11+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d3</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb">Solo ataca objetivos a Baja Altitud</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="Seccion de infanteria" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="7bc1-9ad7-7f3a-56ec">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">1&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">11+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d4</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb">Solo ataca objetivos a Baja Altitud</characteristic>
-      </characteristics>
-    </profile>
-    <profile name="20-23 mm" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="322b-1bd6-e810-0784">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">5&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d4</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
-      </characteristics>
-    </profile>
-    <profile name="30 mm" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="4145-9944-c9bc-5229">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">6&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d6</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
-      </characteristics>
-    </profile>
-    <profile name="37-40 mm" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="52c6-3806-74e7-cab8">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">9&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d6</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
-      </characteristics>
-    </profile>
-    <profile name="57 mm" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="00e3-9950-654a-a1da">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">10&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d10</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
-      </characteristics>
-    </profile>
-    <profile name="75 mm, 3&quot;" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="6666-eb3d-1e44-7eb3">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">10&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d10</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
-      </characteristics>
-    </profile>
-    <profile name="88/90 mm, 3.7&quot;" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="170f-aca0-123e-9796">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">10&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">11+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d10</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
-      </characteristics>
-    </profile>
-    <profile name="4&quot; - 4.7&quot;" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="ad9a-ea4f-8ce2-69c7">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">12&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">11+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d12</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
-      </characteristics>
-    </profile>
-    <profile name="5&quot; - 5.25&quot;" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="870f-8f78-b7ff-c325">
-      <characteristics>
-        <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">12&quot;</characteristic>
-        <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">1+</characteristic>
-        <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">2d6</characteristic>
-        <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
-      </characteristics>
-    </profile>
     <profile name="Bomba 4000 lb" typeId="2fae-70d1-c05c-0e09" typeName="Armas Aire-Tierra" hidden="false" id="42a8-1cc0-4318-953b">
       <characteristics>
         <characteristic name="Clase" typeId="be6a-4b68-7253-e49f">Bomba</characteristic>
@@ -688,39 +561,134 @@
         <characteristic name="Modificador Dados de Armas" typeId="90d0-084e-0aad-928e">+2d6</characteristic>
       </characteristics>
     </profile>
+    <profile name="Ligeramente Cargado" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="661d-bbbb-1c52-a136">
+      <characteristics>
+        <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">-1</characteristic>
+        <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c"/>
+        <characteristic name="Man" typeId="92e8-b264-2d67-38d2"/>
+        <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa"/>
+        <characteristic name="Acc1" typeId="6d83-d537-888a-1447"/>
+        <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430"/>
+        <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6"/>
+        <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06"/>
+        <characteristic name="Tamaño" typeId="c482-b339-6fde-618f"/>
+      </characteristics>
+    </profile>
+    <profile name="Cargado" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="746b-be87-a266-7e78">
+      <characteristics>
+        <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">-2</characteristic>
+        <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">+1</characteristic>
+        <characteristic name="Man" typeId="92e8-b264-2d67-38d2">-1 LVL</characteristic>
+        <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">-1 LVL</characteristic>
+        <characteristic name="Acc1" typeId="6d83-d537-888a-1447">-1</characteristic>
+        <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">-1</characteristic>
+        <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6"/>
+        <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06"/>
+        <characteristic name="Tamaño" typeId="c482-b339-6fde-618f"/>
+      </characteristics>
+    </profile>
+    <profile name="Vel. 1/3 o menos de VMx" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="d8c3-98f2-655e-d235">
+      <characteristics>
+        <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b"/>
+        <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c"/>
+        <characteristic name="Man" typeId="92e8-b264-2d67-38d2"/>
+        <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa"/>
+        <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+        <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+        <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-1</characteristic>
+        <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06"/>
+        <characteristic name="Tamaño" typeId="c482-b339-6fde-618f"/>
+      </characteristics>
+    </profile>
+    <profile name="Vel. entre 1/3 y 2/3 de VMx" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="298b-f6a1-6a44-4b41">
+      <characteristics>
+        <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b"/>
+        <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c"/>
+        <characteristic name="Man" typeId="92e8-b264-2d67-38d2"/>
+        <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa"/>
+        <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+        <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+        <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-2</characteristic>
+        <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06"/>
+        <characteristic name="Tamaño" typeId="c482-b339-6fde-618f"/>
+      </characteristics>
+    </profile>
+    <profile name="Vel. 2/3 o más de VMx" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="f497-8a6c-3a4c-d8a8">
+      <characteristics>
+        <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b"/>
+        <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c"/>
+        <characteristic name="Man" typeId="92e8-b264-2d67-38d2"/>
+        <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa"/>
+        <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+3</characteristic>
+        <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+3</characteristic>
+        <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-2</characteristic>
+        <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06"/>
+        <characteristic name="Tamaño" typeId="c482-b339-6fde-618f"/>
+      </characteristics>
+    </profile>
+    <profile name="Rocket Salvo" typeId="1a67-0781-2e1d-3a57" typeName="Armamento" hidden="false" id="edd0-38d9-92ff-6c28">
+      <characteristics>
+        <characteristic name="Rango" typeId="8ede-345d-2a15-7853">3&quot;</characteristic>
+        <characteristic name="Dados" typeId="f4be-d083-42ef-4cc6">5d6</characteristic>
+        <characteristic name="Daño" typeId="d8ef-9601-b157-a5f9">1d6 por impacto</characteristic>
+      </characteristics>
+    </profile>
+    <profile name="Kamikaze" typeId="1a67-0781-2e1d-3a57" typeName="Armamento" hidden="false" id="292c-14eb-364c-23f6">
+      <characteristics>
+        <characteristic name="Rango" typeId="8ede-345d-2a15-7853">----</characteristic>
+        <characteristic name="Dados" typeId="f4be-d083-42ef-4cc6">----</characteristic>
+        <characteristic name="Daño" typeId="d8ef-9601-b157-a5f9">8 DP si impacta</characteristic>
+      </characteristics>
+    </profile>
   </sharedProfiles>
   <sharedSelectionEntryGroups>
-    <selectionEntryGroup name="Carga Pesada" id="f217-083f-a247-0525" hidden="false" collapsible="true" sortIndex="2">
+    <selectionEntryGroup name="Carga Pesada" id="f217-083f-a247-0525" hidden="false" collapsible="true">
       <constraints>
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1705-9bee-3501-d88e" includeChildSelections="false"/>
       </constraints>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Adiestramiento del Piloto" id="367a-0175-d961-886a" hidden="false" defaultSelectionEntryId="90f7-39e2-b5f5-e2b0" collapsible="true" sortIndex="1">
+    <selectionEntryGroup name="Adiestramiento del Piloto" id="367a-0175-d961-886a" hidden="false" defaultSelectionEntryId="63ff-41b5-ee97-ab47" collapsible="true" sortIndex="1">
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Novato" hidden="false" id="f02a-755c-cc9c-28fd" sortIndex="2">
-          <infoLinks>
-            <infoLink name="Novato" id="d439-28cb-1b8c-c0e1" hidden="false" type="profile" targetId="1919-b772-eda6-eaf0"/>
-          </infoLinks>
-        </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="As" hidden="false" id="57fe-b6e4-9b38-9bdd" sortIndex="5">
+        <selectionEntry type="upgrade" import="true" name="As" hidden="false" id="0d03-3c67-2b31-40a2">
           <infoLinks>
             <infoLink name="As" id="a055-7223-bda4-4578" hidden="false" type="profile" targetId="75b7-bbb3-23fa-4481"/>
           </infoLinks>
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="2"/>
+          </costs>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Bueno" hidden="false" id="1f37-3254-ada7-39af" sortIndex="4">
+        <selectionEntry type="upgrade" import="true" name="Bueno" hidden="false" id="e1f8-3d21-4657-8b97">
           <infoLinks>
             <infoLink name="Bueno" id="784e-631f-a843-3a96" hidden="false" type="profile" targetId="c586-5729-3bc8-4a19"/>
           </infoLinks>
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="1"/>
+          </costs>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Normal" hidden="false" id="90f7-39e2-b5f5-e2b0" sortIndex="3">
+        <selectionEntry type="upgrade" import="true" name="Normal" hidden="false" id="63ff-41b5-ee97-ab47">
           <infoLinks>
             <infoLink name="Normal" id="e379-d5d5-9734-f5e6" hidden="false" type="profile" targetId="3b0c-8b53-942f-f7cb"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Pobre" hidden="false" id="d01f-5ac3-78a1-3ac2" sortIndex="1">
+        <selectionEntry type="upgrade" import="true" name="Novato" hidden="false" id="cf30-2839-7f78-8e67">
+          <infoLinks>
+            <infoLink name="Novato" id="d439-28cb-1b8c-c0e1" hidden="false" type="profile" targetId="1919-b772-eda6-eaf0"/>
+          </infoLinks>
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="-1"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Pobre" hidden="false" id="7ef0-6364-15e2-c88d">
           <infoLinks>
             <infoLink name="Pobre" id="cad5-f8e9-ed2d-d44f" hidden="false" type="profile" targetId="f42a-dcfc-bc29-78f9"/>
           </infoLinks>
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="-2"/>
+          </costs>
         </selectionEntry>
       </selectionEntries>
       <constraints>
@@ -728,18 +696,71 @@
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb15-5ed1-ac18-7406-max" includeChildSelections="false"/>
       </constraints>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Carga Ligera" id="3808-052a-9ea9-815c" hidden="false" sortIndex="3" collapsible="true">
+    <selectionEntryGroup name="Carga Ligera" id="3808-052a-9ea9-815c" hidden="false" collapsible="true">
       <constraints>
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="45ec-5069-6b4b-635a" includeChildSelections="false"/>
       </constraints>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Carga de bombas" id="8d45-3a71-2664-0d3a" hidden="false" sortIndex="2" collapsible="true">
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="50 lb" hidden="false" id="8efd-5e9f-2a8e-9dd5" sortIndex="1">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="50"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="0.05"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 50 lb o menor" id="c414-92e0-c7b3-790c" hidden="false" type="profile" targetId="7129-5cb2-2009-bf73"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="100 lb" hidden="false" id="f3f8-c108-3016-5eec" sortIndex="2">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="100"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="0.1"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 100 lb" id="5c5e-29bd-c0cc-be4d" hidden="false" type="profile" targetId="7d79-c9eb-c6c5-9169"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="250 lb" hidden="false" id="97d5-0618-c5fc-b9e9" sortIndex="3">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="250"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="0.25"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 250 lb" id="f307-e87c-9219-6100" hidden="false" type="profile" targetId="133a-6e00-bee2-240f"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="500 lb" hidden="false" id="2394-f74f-c687-3578" sortIndex="4">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="500"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="0.5"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 500 lb" id="885b-81a6-13a7-48a3" hidden="false" type="profile" targetId="a4d5-d91c-c79a-f826"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="1000 lb" hidden="false" id="9f5e-ef37-294b-f998" sortIndex="5">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="1000"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="1"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 1000 lb" id="8951-249d-727f-ecfb" hidden="false" type="profile" targetId="94eb-b6c9-9c36-d6d9"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="2000 lb" hidden="false" id="0108-d8a1-3bc3-d55b" sortIndex="6">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="2000"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="2"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 2000 lb" id="d64a-fbb4-b9ec-b011" hidden="false" type="profile" targetId="7550-fafd-2bb6-fe99"/>
+          </infoLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedSelectionEntries>
-    <selectionEntry type="upgrade" import="true" name="2x AA Rocket Salvo" hidden="false" id="ea60-0c97-0df3-8051">
-      <infoLinks>
-        <infoLink name="2x RS" id="074a-7ee5-9bb5-c033" hidden="false" type="profile" targetId="b7f3-0713-1316-4c87"/>
-      </infoLinks>
-    </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Plantilla Aeronave" hidden="false" id="fa6f-f501-4bb9-82dd">
       <profiles>
         <profile name="Plantilla Aeronave" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="85f7-22dd-7599-afd6">
@@ -808,5 +829,56 @@
         <entryLink import="true" name="Carga Pesada" hidden="false" id="c36c-9962-fa1a-1064" type="selectionEntryGroup" targetId="f217-083f-a247-0525"/>
       </entryLinks>
     </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Rocket Salvo" hidden="false" id="67c5-9fb5-72b4-c74a">
+      <infoLinks>
+        <infoLink name="Rocket Salvo" id="2e3b-d1bb-275d-3a91" hidden="false" type="profile" targetId="67c5-432f-0b9e-74be"/>
+        <infoLink name="Rocket Salvo" id="07a4-929d-c973-6501" hidden="false" type="profile" targetId="67c5-432f-0b9e-74be"/>
+        <infoLink name="Rocket Salvo" id="0d17-703f-fc2c-0051" hidden="false" type="profile" targetId="edd0-38d9-92ff-6c28"/>
+        <infoLink name="Rocket Salvo" id="4632-d18e-73c1-ff77" hidden="false" type="profile" targetId="edd0-38d9-92ff-6c28"/>
+      </infoLinks>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="51b2-4756-ca63-a05b" includeChildSelections="false"/>
+      </constraints>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="1"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Grand Slam" hidden="false" id="4539-9f83-ed65-ede6">
+      <infoLinks>
+        <infoLink name="Bomba 22000 lb &quot;Grand Slam&quot;" id="0b8e-1f3a-aa5f-88a4" hidden="false" type="profile" targetId="46ef-e783-0aa6-d8ac"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="22000"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="22"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Tallboy" hidden="false" id="67ed-0ff4-55f1-00b9">
+      <infoLinks>
+        <infoLink name="Bomba 12000 lb &quot;Tallboy&quot;" id="d3a9-1647-e052-65e7" hidden="false" type="profile" targetId="bce3-d94f-eb47-4257"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="12000"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="12"/>
+      </costs>
+    </selectionEntry>
   </sharedSelectionEntries>
+  <costTypes>
+    <costType name="Libras" id="69ea-a3e3-b26d-4643" defaultCostLimit="-1" hidden="true"/>
+    <costType name="Puntos" id="76dc-fa0c-4696-09c4" defaultCostLimit="-1"/>
+  </costTypes>
+  <sharedInfoGroups>
+    <infoGroup name="Jet" id="cee1-6d1a-0251-1694" hidden="false">
+      <infoLinks>
+        <infoLink name="Vel. 1/3 o menos de VMx" id="74b2-a022-7690-4382" hidden="false" type="profile" targetId="d8c3-98f2-655e-d235"/>
+        <infoLink name="Vel. entre 1/3 y 2/3 de VMx" id="c874-1ec8-661c-4775" hidden="false" type="profile" targetId="298b-f6a1-6a44-4b41"/>
+        <infoLink name="Vel. 2/3 o más de VMx" id="2ebf-dcca-a346-bb36" hidden="false" type="profile" targetId="f497-8a6c-3a4c-d8a8"/>
+      </infoLinks>
+    </infoGroup>
+  </sharedInfoGroups>
+  <sharedRules>
+    <rule name="Blindaje: 1 Punto" id="684c-377b-d569-dcc3" hidden="false">
+      <description>Ignora 1 DP de cada arma que lo ataque.</description>
+    </rule>
+  </sharedRules>
 </gameSystem>

@@ -1,2 +1,654 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue library="false" id="b291-8c18-c11e-44b5" name="URSS" gameSystemId="sys-fca2-c182-8235-e440" gameSystemRevision="1" revision="1" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema"/>
+<catalogue library="false" id="b291-8c18-c11e-44b5" name="Unión Soviética" gameSystemId="sys-fca2-c182-8235-e440" gameSystemRevision="1" revision="1" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <forceEntries>
+    <forceEntry name="Fuerza Aérea Soviética" id="6059-fcdf-3c24-d7ca" hidden="false">
+      <categoryLinks>
+        <categoryLink name="Cazas" hidden="false" id="ee87-587f-3244-8cca" targetId="ad4d-e91f-087c-500e"/>
+        <categoryLink name="Bombarderos" hidden="false" id="c1cc-3639-bb10-0bec" targetId="255d-9181-67a7-18e6"/>
+        <categoryLink name="Cazabombarderos" hidden="false" id="4db1-ce9b-91a5-f76d" targetId="9672-54f1-abfa-f586"/>
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry type="model" import="true" name="Polikarpov I-16" hidden="false" id="4e63-8ce8-7195-073f">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="f237-68e2-848e-da7f" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Polikarpov I-16" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="b989-f644-cea0-2509">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">10</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">E</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">3</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="7f01-3e62-728e-f2cd" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Rocket Salvo" hidden="false" id="5abf-1d34-2d7a-6bc2" type="selectionEntry" targetId="67c5-9fb5-72b4-c74a"/>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="11c4-cdff-8d39-4e6b" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="440" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="7b7a-aa8f-fe73-4bff" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="2x MG" id="41a4-c314-fddf-22be" hidden="false" type="profile" targetId="d129-6d57-c51b-40d8"/>
+        <infoLink name="Ligeramente Cargado" id="5099-ca24-35bb-56a4" hidden="false" type="profile" targetId="661d-bbbb-1c52-a136"/>
+        <infoLink name="2x 20 mm" id="a2e9-8d07-1639-b641" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+        <infoLink name="Cargado" id="370d-416c-9342-7595" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Polikarpov I-15bis" hidden="false" id="5c2a-7f41-bceb-d175">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="840d-0f27-dd39-b43d" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Polikarpov I-15bis" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="8b91-b808-adac-e785">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">8</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">E</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">HP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+3</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+3</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">2</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="1df0-8a77-7aa8-8cc5" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Rocket Salvo" hidden="false" id="c2eb-5731-665a-c188" type="selectionEntry" targetId="67c5-9fb5-72b4-c74a"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="4x MG" id="1867-d4e9-f9f4-03e6" hidden="false" type="profile" targetId="3e37-3d53-0fa4-c813"/>
+        <infoLink name="Ligeramente Cargado" id="4e80-a6d7-51b8-b01f" hidden="false" type="profile" targetId="661d-bbbb-1c52-a136"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="31"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Yakovlev Yak-1" hidden="false" id="f8b5-2192-236c-d00b">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="834c-6f5a-aa12-0527" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Yakovlev Yak-1" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="531a-8ee0-cc29-0fcf">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">12</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">H</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="e5a3-206c-814d-6d3f" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="293c-7d93-f27d-e73d" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="600" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="97ab-d217-f27b-6fbe" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="2x HMG" id="877c-53e9-a027-d96b" hidden="false" type="profile" targetId="2c8a-8ef9-9ab3-ccc0"/>
+        <infoLink name="1x 20 mm" id="0cde-1140-bcfb-b71a" hidden="false" type="profile" targetId="e06b-6192-f6df-3bf4"/>
+        <infoLink name="Cargado" id="a786-e8cf-77ee-2689" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="28"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Lavochkin-Gorbunov-Gudkov LaGG-3" hidden="false" id="20ad-3618-7fde-6814">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="c105-3675-988b-cac7" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Lavochkin-Gorbunov-Gudkov LaGG-3" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="0cea-f30d-7bcd-e969">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">12</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">H</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="99ce-40f8-9df7-35b0" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="0cb1-4e7e-a086-e7ba" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="660" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="ea3e-e1d5-98c3-fa29" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="1x 20 mm" id="ac1b-44f3-e0b2-a5bb" hidden="false" type="profile" targetId="e06b-6192-f6df-3bf4"/>
+        <infoLink name="2x HMG" id="4ec1-9dd9-2811-a176" hidden="false" type="profile" targetId="2c8a-8ef9-9ab3-ccc0"/>
+        <infoLink name="Cargado" id="f993-169e-70fb-dad2" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="28"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Ilyushin Il-2 Sturmovik" hidden="false" id="76d8-bcec-4ab0-c376">
+      <categoryLinks>
+        <categoryLink targetId="9672-54f1-abfa-f586" id="0474-08e3-176c-961c" primary="true" name="Cazabombarderos"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Ilyushin Il-2 Sturmovik" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="0286-d190-5e8e-7f37">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">9</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">H</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">7 (Blindaje 1)</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Trasera" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="fdaa-8bbc-96de-ddef">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">2x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">2d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="ebce-71bd-85b4-22b5" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="4829-d8c8-f6b9-2b64" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="1350" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="815e-cd5d-9d61-94c0" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Cargado" id="8501-196f-d656-5d3a" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+        <infoLink name="Blindaje: 1 Punto" id="32ed-5bd3-6a0f-6166" hidden="false" type="rule" targetId="684c-377b-d569-dcc3"/>
+        <infoLink name="2x 20 mm" id="b920-aa55-a986-a3f7" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="30"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Ilyshuin Il-4" hidden="false" id="aafd-a31e-c66b-bcb0">
+      <categoryLinks>
+        <categoryLink targetId="9672-54f1-abfa-f586" id="6dd7-be79-66b2-15c6" primary="true" name="Cazabombarderos"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="8c44-7662-da54-a9b2" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="7e8d-7260-1e14-170c" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="2200" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="0187-e7ff-095e-f696" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Cargado" id="9388-ec41-6c37-9dbe" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <profiles>
+        <profile name="Ilyshuin Il-4" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="ba79-7796-4cd7-ad76">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">9</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">L</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">9</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">M</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="e5d7-27d2-642c-4019">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">360º</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="102c-b42a-c7a1-e6ad">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º frontal</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Trasera" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="77aa-fee4-eb79-cd9c">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntries>
+        <selectionEntry type="upgrade" import="true" name="Torpedo 1800 lb" hidden="false" id="bd06-2f40-5eb0-ef94">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="1800"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="1"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Torpedo" id="4f66-ba89-9146-4b51" hidden="false" type="profile" targetId="e1e6-7b73-13d2-b573"/>
+          </infoLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb79-bfe9-468f-febd" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntry>
+      </selectionEntries>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="21"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Tupolev SB-2" hidden="false" id="ead8-bea7-0314-acff">
+      <categoryLinks>
+        <categoryLink targetId="255d-9181-67a7-18e6" id="ab8b-ca9a-15a3-abef" primary="true" name="Bombarderos"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Tupolev SB-2" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="c0fa-a7f7-0d5a-fdd7">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">9</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">L</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">7</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="6663-9eaf-7955-3ca4">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">2x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">360º</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="a8be-2a13-87d2-ee8c">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">2x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º frontal</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Ventral" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="2d1c-5a3a-b611-41bb">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="ef39-f372-8571-b4b8" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="1500" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="5be3-e5aa-9354-8993" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="fda3-d581-67c5-1857" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Cargado" id="af76-ad0f-3ab4-c354" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="18"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Petlyakov Pe-2" hidden="false" id="1410-9967-2e7a-a432">
+      <categoryLinks>
+        <categoryLink targetId="255d-9181-67a7-18e6" id="a5c0-8f45-e37d-2c3b" primary="true" name="Bombarderos"/>
+      </categoryLinks>
+      <entryLinks>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="8301-01ac-362b-6d2b" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="3500" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="bfae-e142-d066-d4f1" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="6b44-f1dc-4717-ea89" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+      <profiles>
+        <profile name="Petlyakov Pe-2" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="cb6b-84a4-2c03-0289">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">13</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">M</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">9</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">M</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Trasera" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="1ade-a184-818c-2242">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="7d1d-c97a-c713-b128">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">360º</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="1x HMG" id="30c5-efd1-346f-98af" hidden="false" type="profile" targetId="37d0-6a85-e79e-b8a4"/>
+        <infoLink name="1x MG" id="2153-a768-06a1-e43e" hidden="false" type="profile" targetId="5407-1a8e-661b-65db"/>
+        <infoLink name="Cargado" id="ed66-c4f4-65cd-a9e2" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="23"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Lavochkin La-5" hidden="false" id="ab0a-fde7-374a-a059">
+      <profiles>
+        <profile name="Lavochkin La-5" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="de0c-ccb2-cb5e-634e">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">14</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">4</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">H</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="b3fd-3a39-6264-89df" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="650" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="9a5c-2329-af2e-583f" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Rocket Salvo" hidden="false" id="eb1c-4ff7-f4ab-a60b" type="selectionEntry" targetId="67c5-9fb5-72b4-c74a"/>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="7e5b-94dd-16f4-b136" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="2x 20 mm" id="9faf-151e-a2a4-80d9" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+        <infoLink name="Ligeramente Cargado" id="9df6-6b62-d53b-ff70" hidden="false" type="profile" targetId="661d-bbbb-1c52-a136"/>
+        <infoLink name="Cargado" id="65d6-6cac-5c90-256d" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="31"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="4d36-6b6d-f9a4-3fec" primary="true" name="Cazas"/>
+      </categoryLinks>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Polikarpov I-15" hidden="false" id="cd4b-beca-a9a8-8293">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="4bd8-3fef-2a7a-bd0b" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Polikarpov I-15" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="8869-adf5-8be3-2d0a">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">8</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">E</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">2</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="9daf-7323-7c26-54b3" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="ea7b-608b-4aab-fb3d" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="330" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="7808-2a01-b396-876b" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="4x MG" id="7109-b1e0-8fa6-5d80" hidden="false" type="profile" targetId="3e37-3d53-0fa4-c813"/>
+        <infoLink name="Cargado" id="5c77-9e1b-cb05-ee79" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="18"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Tupolev Tu-2" hidden="false" id="9cdc-174a-55f4-ed34">
+      <categoryLinks>
+        <categoryLink targetId="255d-9181-67a7-18e6" id="ce1f-bcc0-f57f-92db" primary="true" name="Bombarderos"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Tupolev Tu-2" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="5499-e3f6-5a9c-8267">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">12</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">L</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">12</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">L</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Ventral" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="5e15-0351-88d8-b891">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="986d-fbfb-4cf7-1cd0">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x HMG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">12&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="506c-0156-f796-294e" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="4000" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="481f-355e-fc40-4591" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="c29f-0552-ec82-fe7d" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Cargado" id="6a60-c8ba-d35d-5089" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+        <infoLink name="2x 20 mm" id="cbe6-b300-bbde-a65f" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="24"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Yakovlev Yak-9" hidden="false" id="a7f4-89e8-7b41-fbc9">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="d907-5034-4a3a-9348" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Yakovlev Yak-9" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="c607-92b0-2956-fe56">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">13</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">3</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">M</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">MP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="97da-f461-a0f6-98de" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="b297-435a-1936-db8b" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="660" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="bc74-88fc-38a0-3994" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Cargado" id="0023-b547-fb72-6e2e" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+        <infoLink name="1x 20 mm" id="8d39-c0c2-4976-76f5" hidden="false" type="profile" targetId="e06b-6192-f6df-3bf4"/>
+        <infoLink name="1x HMG" id="0665-e59c-e657-e757" hidden="false" type="profile" targetId="37d0-6a85-e79e-b8a4"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="25"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Lavochkin La-7" hidden="false" id="b690-86b5-a62b-4d28">
+      <categoryLinks>
+        <categoryLink targetId="ad4d-e91f-087c-500e" id="4ce2-69cd-53c5-3ca0" primary="true" name="Cazas"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Lavochkin La-7" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="4d73-2bdd-ddd8-1a19">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">14</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">4</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">H</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">HP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+3</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+3</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="67d2-67a8-f741-6e3b" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="f9b6-4f3a-01b6-9959" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="650" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="be44-33fe-21b7-37bd" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+        <entryLink import="true" name="Rocket Salvo" hidden="false" id="0237-0c1c-155e-36c7" type="selectionEntry" targetId="67c5-9fb5-72b4-c74a"/>
+      </entryLinks>
+      <infoLinks>
+        <infoLink name="Ligeramente Cargado" id="6933-0387-d7ba-9b37" hidden="false" type="profile" targetId="661d-bbbb-1c52-a136"/>
+        <infoLink name="2x 20 mm" id="40e4-0b46-dc6a-8e01" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
+        <infoLink name="Cargado" id="2f80-a18e-27d6-2218" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="38"/>
+      </costs>
+    </selectionEntry>
+    <selectionEntry type="model" import="true" name="Beriev MBR-2" hidden="false" id="4bb3-1e64-60d4-4049">
+      <entryLinks>
+        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="2be6-1f98-04ca-e948" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Carga de bombas" hidden="false" id="507f-cbdf-597f-9af6" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
+          <constraints>
+            <constraint type="max" value="1100" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="4f66-3929-08be-8247" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+      <profiles>
+        <profile name="Beriev MBR-2" typeId="284a-f5f9-aaf4-eff8" typeName="Aeronave" hidden="false" id="e3ca-6cc2-fdf1-b353">
+          <characteristics>
+            <characteristic name="Vel. Max" typeId="8fa4-b453-0684-a74b">4</characteristic>
+            <characteristic name="Vel. Min" typeId="06a3-9de4-3b72-cd6c">2</characteristic>
+            <characteristic name="Man" typeId="92e8-b264-2d67-38d2">E</characteristic>
+            <characteristic name="Pwr" typeId="cac6-777c-4dd6-77fa">LP</characteristic>
+            <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
+            <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+0</characteristic>
+            <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="03d3-c79f-d35e-b517">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">180º trasero</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="aa90-0e6f-bd3a-beba">
+          <characteristics>
+            <characteristic name="Arma" typeId="cc63-a45d-eb7f-0cf0">1x MG</characteristic>
+            <characteristic name="Rango" typeId="4940-14d0-612b-10b1">9&quot;</characteristic>
+            <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
+            <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
+            <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º frontal</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <infoLinks>
+        <infoLink name="Cargado" id="de09-d252-3f00-cded" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
+      </infoLinks>
+      <costs>
+        <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+        <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="10"/>
+      </costs>
+      <categoryLinks>
+        <categoryLink targetId="255d-9181-67a7-18e6" id="f786-5335-1371-7dc3" primary="true" name="Bombarderos"/>
+      </categoryLinks>
+    </selectionEntry>
+  </selectionEntries>
+</catalogue>

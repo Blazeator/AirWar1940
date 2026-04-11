@@ -1,0 +1,613 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue library="false" id="3a61-21ae-3981-e509" name="Unidades Terrestres" gameSystemId="sys-fca2-c182-8235-e440" gameSystemRevision="2" revision="1" battleScribeVersion="2.03" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <forceEntries>
+    <forceEntry name="Unidades Terrestres" id="6d98-bfbd-ca4f-ed1f" hidden="false">
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="7a7b-55ab-6137-5a62" targetId="728b-f2f1-ae5e-49f8"/>
+        <categoryLink name="Objetivos Terrestres" hidden="false" id="94a7-095c-957d-585c" targetId="22a7-4246-e8ff-7cf6"/>
+      </categoryLinks>
+    </forceEntry>
+  </forceEntries>
+  <selectionEntries>
+    <selectionEntry type="unit" import="true" name="Sección de Infantería" hidden="false" id="345b-ab28-9979-2117">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="b553-ea2e-9d75-669f" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Infantería" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="030b-5e75-38c1-2e7c">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Medio pelotón (unos 16 soldados)</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Seccion de infanteria" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="b9e6-44e8-2113-74fd">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">1&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">11+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d4</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb">Solo ataca objetivos a Baja Altitud</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Camión Transporte" hidden="false" id="9aaa-6f39-5a1d-9974">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="f00c-32fa-d9cf-c8f4" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Camión Transporte" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="0d69-97d8-8748-a614">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">2</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">3 a 5 vehículos</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armamento" id="ae18-7404-9b56-d88b" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="HMG" hidden="false" id="8878-a94e-4182-4e94" type="selectionEntry" targetId="4de9-d796-e53b-7ba5"/>
+            <entryLink import="true" name="LMG" hidden="false" id="b263-5cab-8cfd-6805" type="selectionEntry" targetId="d30c-1984-507c-8333"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9d6f-85a2-b533-c92a" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="APC / Semioruga" hidden="false" id="4a72-077b-c63d-ac65">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="4722-2561-6866-734b" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="APC / Semioruga" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="41f0-ecd1-318e-36f4">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Sección o medio pelotón (2 vehículos)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armamento" id="0d73-0e9f-ea90-fc8b" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="HMG" hidden="false" id="3ce0-7b46-ce88-610e" type="selectionEntry" targetId="4de9-d796-e53b-7ba5"/>
+            <entryLink import="true" name="LMG" hidden="false" id="531b-a33e-1790-403d" type="selectionEntry" targetId="d30c-1984-507c-8333"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="29d2-c605-5b51-69a6" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Tanque" hidden="false" id="8e30-2a1b-5a91-3e6a">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="14f9-fb98-58c6-8bdf" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Tanque" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="3af1-170e-af24-8a37">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Sección o medio pelotón (2 vehículos)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Bunkers" hidden="false" id="ae2d-322e-9a73-da91">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="1c91-e5b1-9587-8402" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Bunkers" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="38b3-c631-55a1-ad5e">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">4</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">2 a 4 bunkers defendidos por unos 16 soldados</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Vehículo AA sin blindaje" hidden="false" id="c0a4-b903-8364-4a22">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="8888-f749-43c4-6cdb" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Vehículo AA sin blindaje" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="7017-1e3b-bc42-37a2">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Sección o medio pelotón (2 vehículos)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Armamento" hidden="false" id="88e4-ea6a-10e2-f073" type="selectionEntryGroup" targetId="4a86-8a25-194f-5a0a">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cdc6-1af1-1526-8771" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Vehículo AA blindado" hidden="false" id="5570-05bb-a0d8-9d5f">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="2b3e-e6f9-ffb7-8d65" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Vehículo AA blindado" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="1ae1-efac-062a-23b6">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">4</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Sección o medio pelotón (2 vehículos)</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Armamento" hidden="false" id="7739-193c-26a4-20da" type="selectionEntryGroup" targetId="4a86-8a25-194f-5a0a">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e1c0-2642-5483-2c02" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Cañones AA fijos o remolcados" hidden="false" id="5ae8-3df4-dd55-88b0">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="6c83-95c9-2ad4-04af" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Cañones AA fijos o remolcados" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="8915-a2db-b84d-ad35">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">5</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Posición AA</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Armamento" hidden="false" id="49bc-f922-89d5-7edd" type="selectionEntryGroup" targetId="4a86-8a25-194f-5a0a">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb62-f225-0135-01e1" includeChildSelections="false"/>
+          </constraints>
+        </entryLink>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Radar" hidden="false" id="103d-66b0-1f7e-1438">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="c5ab-da42-604b-b4da" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Radar" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="2be7-a977-2624-c6ef">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">1</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Estación Radar</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Puente de madera" hidden="false" id="8a22-73b9-3f59-8169">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="68db-f410-6006-630a" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Puente de madera" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="29a3-bb7c-f35c-bd68">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Puente de madera pequeño y estrecho</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Puente pequeño de piedra u hormigón" hidden="false" id="792d-107a-7d37-7766">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="e19a-7652-feb3-5c81" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Puente de piedra u hormigón pequeño" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="ed3e-94d8-8282-976e">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">4 a 8</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Puente pequeño sobre un arroyo o acequia, soporta vehículos ligeros</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Puente grande de hormigón o acero" hidden="false" id="5a1f-af8c-163b-de19">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="c045-1207-249d-98c8" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Puente grande de hormigón o acero" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="1ac6-7e81-36e1-526b">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Pesado</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">10 a 20 por soporte</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Puente enorme de carretera o ferrocarril, sobre un rio o canal, que soporta trafico pesado.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Refugio reforzado de aeronaves" hidden="false" id="ac84-8a77-acb0-ada0">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="9205-bcc3-ef91-1917" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Refugio reforzado de aeronaves" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="cd3a-6d12-ab1a-dae9">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Pesado</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">4 a 8</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Refugio reforzado de aeronaves</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Edificio pequeño" hidden="false" id="8e69-01b3-ef13-0d31">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="774b-44b3-a451-5ac3" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Edificio pequeño" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="261e-349a-782f-018a">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">1 a 5</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Edificio de madera o cabaña, edificio comercial pequeño</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Edificio Mediano" hidden="false" id="4945-bf02-1e2f-25fc">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="177a-d0bb-0e79-1d6c" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Edificio Mediano" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="188e-1218-01e3-018b">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3 a 10</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Edificio industrial pequeño, edificio comercial grande</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Edificio Grande" hidden="false" id="4fb3-11c0-9b4f-0e6c">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="c933-feb5-1c8a-daaa" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Edificio Grande" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="20e2-1c83-6bc8-ed16">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Pesado</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">5 a 15</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Edificio Industrial grande, edificio militar reforzado</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Pista pequeña" hidden="false" id="d4d8-5de3-99a7-061e">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="3eb2-662f-f202-e00b" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Pista pequeña" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="aaae-1edf-237d-35ad">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">5 a 10</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Pista despegue de aeródromo comercial o privado pequeño</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Pista grande" hidden="false" id="ca56-0972-8c85-df41">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="748d-c257-c270-b5e7" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Pista grande" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="b913-bcc7-7bcc-9d63">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">10 a 20</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Pista despegue de aeródromo comercial grande o militar</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Barco" hidden="false" id="2d9b-dfcc-f066-caeb">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="0276-2230-a665-2a69" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Barco" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="b239-b11a-f1e7-e80f">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">2</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Barco de remo, ligero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Lancha desembarco" hidden="false" id="2c40-6140-c2a1-8f79">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="e25d-4a03-4540-905b" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Lancha desembarco" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="a448-2eae-67b8-e2f2">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">4</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">LCA, LCVP</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Armamento" id="567e-3c08-db79-9f0a" hidden="false">
+          <entryLinks>
+            <entryLink import="true" name="HMG" hidden="false" id="e4e0-2afa-9822-004e" type="selectionEntry" targetId="4de9-d796-e53b-7ba5"/>
+            <entryLink import="true" name="LMG" hidden="false" id="9297-62c0-b070-61c6" type="selectionEntry" targetId="d30c-1984-507c-8333"/>
+          </entryLinks>
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9bd9-349c-b0d4-bfbd" includeChildSelections="false"/>
+          </constraints>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Patrullera" hidden="false" id="0efc-3b1d-f5a6-9709">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="acf3-4405-b9ad-0ea7" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Patrullera" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="3126-8467-3c23-5c95">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">5</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">MTB, cañonera, etc...</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Armamento" hidden="false" id="d2fc-9624-9dab-475c" type="selectionEntryGroup" targetId="4a86-8a25-194f-5a0a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Destructor" hidden="false" id="7fb6-8ae2-cf8d-7550">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="7d2c-11f1-59ed-1c52" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Destructor" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="218b-787a-c941-31a8">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">15</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Destructor</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Armamento" hidden="false" id="4e96-18aa-a4a7-e34e" type="selectionEntryGroup" targetId="4a86-8a25-194f-5a0a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Crucero" hidden="false" id="0d8e-86f8-a4ad-ce9c">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="6da7-84fe-aefc-a96f" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Crucero" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="6737-d259-a451-5794">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Pesado</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">30-50</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Crucero</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Armamento" hidden="false" id="512c-17d8-4aa5-9c15" type="selectionEntryGroup" targetId="4a86-8a25-194f-5a0a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Crucero Pesado" hidden="false" id="9580-6976-b8c9-be1c">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="b62c-35e1-e5fe-922b" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Crucero Pesado" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="9248-5922-7624-bdce">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Pesado</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">40-70</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Crucero pesado, Portaaviones</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Armamento" hidden="false" id="c615-fa2f-0b1e-8fa9" type="selectionEntryGroup" targetId="4a86-8a25-194f-5a0a"/>
+      </entryLinks>
+    </selectionEntry>
+    <selectionEntry type="unit" import="true" name="Acorazado" hidden="false" id="a989-521d-6b33-ec24">
+      <categoryLinks>
+        <categoryLink targetId="22a7-4246-e8ff-7cf6" id="419a-44af-85ef-b7f7" primary="true" name="Objetivos Terrestres"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Acorazado" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="8d1a-6a82-fbdc-5763">
+          <characteristics>
+            <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Pesado</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">70-100</characteristic>
+            <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Acorazado, Acorazado pesado</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <entryLinks>
+        <entryLink import="true" name="Armamento" hidden="false" id="c972-c8b7-24e5-df6f" type="selectionEntryGroup" targetId="4a86-8a25-194f-5a0a"/>
+      </entryLinks>
+    </selectionEntry>
+  </selectionEntries>
+  <rules>
+    <rule name="*" id="1b80-e13c-9ebe-b8d8" hidden="false">
+      <description>Los objetivos Ligeros atrincherados o en cobertura (bosque, jungla, etc...) se consideran Medio</description>
+    </rule>
+  </rules>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Armamento" id="4a86-8a25-194f-5a0a" hidden="false">
+      <entryLinks>
+        <entryLink import="true" name="Cañones de 4&quot; - 4.7&quot;" hidden="false" id="aa4a-ae46-4434-30df" type="selectionEntry" targetId="ccc1-90a3-1af1-bef5"/>
+        <entryLink import="true" name="Cañones de 5&quot; - 5.25&quot;" hidden="false" id="8bd8-8042-9752-d0bf" type="selectionEntry" targetId="3d8b-0f1c-03c6-1760"/>
+        <entryLink import="true" name="Cañones de 20-23 mm" hidden="false" id="a2cf-2c22-bcaf-df93" type="selectionEntry" targetId="e3fa-ec0e-6090-faa8"/>
+        <entryLink import="true" name="Cañones de 30 mm" hidden="false" id="8119-ef5d-a1bf-783a" type="selectionEntry" targetId="35c1-c60d-4d63-1a69"/>
+        <entryLink import="true" name="Cañones de 37-40 mm" hidden="false" id="22d1-2b30-e158-ddc9" type="selectionEntry" targetId="ea7f-f03c-b690-6279"/>
+        <entryLink import="true" name="Cañones de 57 mm" hidden="false" id="28ac-1bad-2cef-85d7" type="selectionEntry" targetId="517a-4af1-356a-687b"/>
+        <entryLink import="true" name="Cañones de 75 mm, 3&quot;" hidden="false" id="8f9e-e56d-298a-76c8" type="selectionEntry" targetId="e56e-1a40-a3b1-3db4"/>
+        <entryLink import="true" name="Cañones de 88/90 mm, 3.7&quot;" hidden="false" id="8ff4-6904-265b-a5ee" type="selectionEntry" targetId="6296-4746-1c23-57ba"/>
+        <entryLink import="true" name="HMG" hidden="false" id="587e-ef16-14e6-1ac4" type="selectionEntry" targetId="4de9-d796-e53b-7ba5"/>
+        <entryLink import="true" name="LMG" hidden="false" id="8b9d-bdab-3800-00f0" type="selectionEntry" targetId="d30c-1984-507c-8333"/>
+      </entryLinks>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+  <sharedSelectionEntries>
+    <selectionEntry type="upgrade" import="true" name="Cañones de 4&quot; - 4.7&quot;" hidden="false" id="ccc1-90a3-1af1-bef5">
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="e552-1671-cf0b-a3b1" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="4&quot; - 4.7&quot;" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="c2b1-6e95-b368-177e">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">12&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">11+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d12</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Cañones de 5&quot; - 5.25&quot;" hidden="false" id="3d8b-0f1c-03c6-1760">
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="06ea-5f80-b5d2-1081" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="5&quot; - 5.25&quot;" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="d093-48a5-6652-431d">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">12&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">1+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">2d6</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Cañones de 20-23 mm" hidden="false" id="e3fa-ec0e-6090-faa8">
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="15a7-7011-8de1-bc0a" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="20-23 mm" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="7b44-6382-601f-4f90">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">5&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d4</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Cañones de 30 mm" hidden="false" id="35c1-c60d-4d63-1a69">
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="2efd-a3bf-0d73-9335" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="30 mm" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="41ac-ebd9-8e18-840c">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">6&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d6</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Cañones de 37-40 mm" hidden="false" id="ea7f-f03c-b690-6279">
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="2f30-9b8d-686b-9a4f" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="37-40 mm" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="a18f-9687-3624-6646">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">9&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d6</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Cañones de 57 mm" hidden="false" id="517a-4af1-356a-687b">
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="818a-439f-80f0-6e74" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="57 mm" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="9dd1-b3db-a512-3f69">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">10&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d10</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Cañones de 75 mm, 3&quot;" hidden="false" id="e56e-1a40-a3b1-3db4">
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="6ad5-5e12-d764-b383" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="75 mm, 3&quot;" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="de97-91e8-6ffd-8e68">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">10&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d10</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="Cañones de 88/90 mm, 3.7&quot;" hidden="false" id="6296-4746-1c23-57ba">
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="d18c-ab67-d07d-e7e1" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="88/90 mm, 3.7&quot;" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="9b73-2b0b-a132-37a4">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">10&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">11+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d10</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="HMG" hidden="false" id="4de9-d796-e53b-7ba5">
+      <profiles>
+        <profile name="HMG" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="5e88-e1a1-ad81-bd46">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">4&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">10+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d4</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb">Solo ataca objetivos a Baja Altitud</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="4d34-6d6f-d39c-95cf" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+    </selectionEntry>
+    <selectionEntry type="upgrade" import="true" name="LMG" hidden="false" id="d30c-1984-507c-8333">
+      <profiles>
+        <profile name="LMG" typeId="be8c-42e1-91aa-bbcd" typeName="Armas Tierra-Aire" hidden="false" id="95b6-994b-57d4-4648">
+          <characteristics>
+            <characteristic name="Rango" typeId="2e87-2fe0-d02c-c139">3&quot;</characteristic>
+            <characteristic name="Impacto" typeId="4c46-b5dd-4cef-e8b8">11+</characteristic>
+            <characteristic name="Daño" typeId="e17c-0fa7-a6da-2419">1d3</characteristic>
+            <characteristic name="Notas" typeId="c219-19de-251e-89cb">Solo ataca objetivos a Baja Altitud</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <categoryLinks>
+        <categoryLink name="Armas Tierra-Aire" hidden="false" id="a756-1ccb-9820-02a1" targetId="728b-f2f1-ae5e-49f8" primary="true"/>
+      </categoryLinks>
+    </selectionEntry>
+  </sharedSelectionEntries>
+</catalogue>
