@@ -649,7 +649,7 @@
     </selectionEntryGroup>
     <selectionEntryGroup name="Adiestramiento del Piloto" id="367a-0175-d961-886a" hidden="false" defaultSelectionEntryId="63ff-41b5-ee97-ab47" collapsible="true" sortIndex="1">
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="As" hidden="false" id="0d03-3c67-2b31-40a2">
+        <selectionEntry type="upgrade" import="true" name="As" hidden="true" id="0d03-3c67-2b31-40a2">
           <infoLinks>
             <infoLink name="As" id="a055-7223-bda4-4578" hidden="false" type="profile" targetId="75b7-bbb3-23fa-4481"/>
           </infoLinks>
@@ -658,7 +658,7 @@
             <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="2"/>
           </costs>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Bueno" hidden="false" id="e1f8-3d21-4657-8b97">
+        <selectionEntry type="upgrade" import="true" name="Bueno" hidden="true" id="e1f8-3d21-4657-8b97">
           <infoLinks>
             <infoLink name="Bueno" id="784e-631f-a843-3a96" hidden="false" type="profile" targetId="c586-5729-3bc8-4a19"/>
           </infoLinks>
@@ -672,7 +672,7 @@
             <infoLink name="Normal" id="e379-d5d5-9734-f5e6" hidden="false" type="profile" targetId="3b0c-8b53-942f-f7cb"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Novato" hidden="false" id="cf30-2839-7f78-8e67">
+        <selectionEntry type="upgrade" import="true" name="Novato" hidden="true" id="cf30-2839-7f78-8e67">
           <infoLinks>
             <infoLink name="Novato" id="d439-28cb-1b8c-c0e1" hidden="false" type="profile" targetId="1919-b772-eda6-eaf0"/>
           </infoLinks>
@@ -681,13 +681,45 @@
             <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="-1"/>
           </costs>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="Pobre" hidden="false" id="7ef0-6364-15e2-c88d">
+        <selectionEntry type="upgrade" import="true" name="Pobre" hidden="true" id="7ef0-6364-15e2-c88d">
           <infoLinks>
             <infoLink name="Pobre" id="cad5-f8e9-ed2d-d44f" hidden="false" type="profile" targetId="f42a-dcfc-bc29-78f9"/>
           </infoLinks>
           <costs>
             <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
             <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="-2"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="As" hidden="false" id="1bd2-204b-14c3-3131">
+          <infoLinks>
+            <infoLink name="As" id="5b3d-29e6-d242-d194" hidden="false" type="profile" targetId="75b7-bbb3-23fa-4481"/>
+          </infoLinks>
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Bueno" hidden="false" id="18a7-8765-6258-0fb0">
+          <infoLinks>
+            <infoLink name="Bueno" id="4ba5-122d-8818-a838" hidden="false" type="profile" targetId="c586-5729-3bc8-4a19"/>
+          </infoLinks>
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Novato" hidden="false" id="53d7-386d-be85-4471">
+          <infoLinks>
+            <infoLink name="Novato" id="c721-dad2-0528-d04e" hidden="false" type="profile" targetId="1919-b772-eda6-eaf0"/>
+          </infoLinks>
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="Pobre" hidden="false" id="af07-9657-11ba-0465">
+          <infoLinks>
+            <infoLink name="Pobre" id="d64d-fe47-b2cb-399a" hidden="false" type="profile" targetId="f42a-dcfc-bc29-78f9"/>
+          </infoLinks>
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
           </costs>
         </selectionEntry>
       </selectionEntries>
@@ -703,7 +735,7 @@
     </selectionEntryGroup>
     <selectionEntryGroup name="Carga de bombas" id="8d45-3a71-2664-0d3a" hidden="false" sortIndex="2" collapsible="true">
       <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="50 lb" hidden="false" id="8efd-5e9f-2a8e-9dd5" sortIndex="1">
+        <selectionEntry type="upgrade" import="true" name="50 lb" hidden="true" id="8efd-5e9f-2a8e-9dd5" sortIndex="1">
           <costs>
             <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="50"/>
             <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="0.05"/>
@@ -712,7 +744,7 @@
             <infoLink name="Bomba 50 lb o menor" id="c414-92e0-c7b3-790c" hidden="false" type="profile" targetId="7129-5cb2-2009-bf73"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="100 lb" hidden="false" id="f3f8-c108-3016-5eec" sortIndex="2">
+        <selectionEntry type="upgrade" import="true" name="100 lb" hidden="true" id="f3f8-c108-3016-5eec" sortIndex="2">
           <costs>
             <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="100"/>
             <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="0.1"/>
@@ -721,7 +753,7 @@
             <infoLink name="Bomba 100 lb" id="5c5e-29bd-c0cc-be4d" hidden="false" type="profile" targetId="7d79-c9eb-c6c5-9169"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="250 lb" hidden="false" id="97d5-0618-c5fc-b9e9" sortIndex="3">
+        <selectionEntry type="upgrade" import="true" name="250 lb" hidden="true" id="97d5-0618-c5fc-b9e9" sortIndex="3">
           <costs>
             <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="250"/>
             <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="0.25"/>
@@ -730,7 +762,7 @@
             <infoLink name="Bomba 250 lb" id="f307-e87c-9219-6100" hidden="false" type="profile" targetId="133a-6e00-bee2-240f"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="500 lb" hidden="false" id="2394-f74f-c687-3578" sortIndex="4">
+        <selectionEntry type="upgrade" import="true" name="500 lb" hidden="true" id="2394-f74f-c687-3578" sortIndex="4">
           <costs>
             <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="500"/>
             <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="0.5"/>
@@ -739,7 +771,7 @@
             <infoLink name="Bomba 500 lb" id="885b-81a6-13a7-48a3" hidden="false" type="profile" targetId="a4d5-d91c-c79a-f826"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="1000 lb" hidden="false" id="9f5e-ef37-294b-f998" sortIndex="5">
+        <selectionEntry type="upgrade" import="true" name="1000 lb" hidden="true" id="9f5e-ef37-294b-f998" sortIndex="5">
           <costs>
             <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="1000"/>
             <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="1"/>
@@ -748,13 +780,62 @@
             <infoLink name="Bomba 1000 lb" id="8951-249d-727f-ecfb" hidden="false" type="profile" targetId="94eb-b6c9-9c36-d6d9"/>
           </infoLinks>
         </selectionEntry>
-        <selectionEntry type="upgrade" import="true" name="2000 lb" hidden="false" id="0108-d8a1-3bc3-d55b" sortIndex="6">
+        <selectionEntry type="upgrade" import="true" name="2000 lb" hidden="true" id="0108-d8a1-3bc3-d55b" sortIndex="6">
           <costs>
             <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="2000"/>
             <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="2"/>
           </costs>
           <infoLinks>
             <infoLink name="Bomba 2000 lb" id="d64a-fbb4-b9ec-b011" hidden="false" type="profile" targetId="7550-fafd-2bb6-fe99"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="50 lb" hidden="false" id="ce22-a535-8ed2-f722" sortIndex="1">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="50"/>
+            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="0"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 50 lb o menor" id="ebf8-6136-2bce-d421" hidden="false" type="profile" targetId="7129-5cb2-2009-bf73"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="100 lb" hidden="false" id="4d14-ef15-5e74-0997" sortIndex="2">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="100"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 100 lb" id="60e8-bb58-d73b-04c5" hidden="false" type="profile" targetId="7d79-c9eb-c6c5-9169"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="250 lb" hidden="false" id="147d-ad24-fbe9-8d3f" sortIndex="3">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="250"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 250 lb" id="fad3-c31b-616f-52b1" hidden="false" type="profile" targetId="133a-6e00-bee2-240f"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="500 lb" hidden="false" id="e4a9-2479-47b6-9767" sortIndex="4">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="500"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 500 lb" id="2ee0-5f47-a962-9ab1" hidden="false" type="profile" targetId="a4d5-d91c-c79a-f826"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="1000 lb" hidden="false" id="b20a-3e06-010b-26d5" sortIndex="5">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="1000"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 1000 lb" id="5083-9d38-3b0f-275b" hidden="false" type="profile" targetId="94eb-b6c9-9c36-d6d9"/>
+          </infoLinks>
+        </selectionEntry>
+        <selectionEntry type="upgrade" import="true" name="2000 lb" hidden="false" id="0aa8-8788-7ac2-81b6" sortIndex="6">
+          <costs>
+            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="2000"/>
+          </costs>
+          <infoLinks>
+            <infoLink name="Bomba 2000 lb" id="364b-6c9d-1504-f595" hidden="false" type="profile" targetId="7550-fafd-2bb6-fe99"/>
           </infoLinks>
         </selectionEntry>
       </selectionEntries>
