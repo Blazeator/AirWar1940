@@ -180,6 +180,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">2d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
       </profiles>
@@ -212,6 +213,7 @@
             <constraint type="max" value="2200" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="0187-e7ff-095e-f696" includeChildSelections="false"/>
           </constraints>
         </entryLink>
+        <entryLink import="true" name="Torpedo 1800 lb" hidden="false" id="6d9d-ae34-b7d2-6e45" type="selectionEntry" targetId="288f-9ada-a399-2073"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="Cargado" id="9388-ec41-6c37-9dbe" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
@@ -237,6 +239,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">360º</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
         <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="102c-b42a-c7a1-e6ad">
@@ -246,6 +249,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º frontal</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
         <profile name="Arma Trasera" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="77aa-fee4-eb79-cd9c">
@@ -255,23 +259,10 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
       </profiles>
-      <selectionEntries>
-        <selectionEntry type="upgrade" import="true" name="Torpedo 1800 lb" hidden="false" id="bd06-2f40-5eb0-ef94">
-          <costs>
-            <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="1800"/>
-            <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="1"/>
-          </costs>
-          <infoLinks>
-            <infoLink name="Torpedo" id="4f66-ba89-9146-4b51" hidden="false" type="profile" targetId="e1e6-7b73-13d2-b573"/>
-          </infoLinks>
-          <constraints>
-            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb79-bfe9-468f-febd" includeChildSelections="false"/>
-          </constraints>
-        </selectionEntry>
-      </selectionEntries>
       <costs>
         <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
         <cost name="Puntos" typeId="76dc-fa0c-4696-09c4" value="21"/>
@@ -302,6 +293,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">360º</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
         <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="a8be-2a13-87d2-ee8c">
@@ -311,6 +303,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º frontal</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
         <profile name="Arma Ventral" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="2d1c-5a3a-b611-41bb">
@@ -320,6 +313,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
       </profiles>
@@ -372,6 +366,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
         <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="7d1d-c97a-c713-b128">
@@ -381,6 +376,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">360º</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
       </profiles>
@@ -493,6 +489,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
         <profile name="Arma Dorsal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="986d-fbfb-4cf7-1cd0">
@@ -502,6 +499,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º trasero</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
       </profiles>
@@ -627,6 +625,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">180º trasero</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
         <profile name="Arma Frontal" typeId="db01-006d-b8b4-a755" typeName="Armamento defensivo" hidden="false" id="aa90-0e6f-bd3a-beba">
@@ -636,6 +635,7 @@
             <characteristic name="Dados" typeId="348d-d26e-0ca8-9390">1d6</characteristic>
             <characteristic name="Daño" typeId="7695-7d32-ea25-7287">1 DP</characteristic>
             <characteristic name="Arco de tiro" typeId="a785-bb7b-a660-1bdf">90º frontal</characteristic>
+            <characteristic name="Munición" typeId="752d-a2e0-114b-2dce"/>
           </characteristics>
         </profile>
       </profiles>
