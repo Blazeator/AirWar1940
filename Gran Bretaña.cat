@@ -101,7 +101,9 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+0</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">17</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️⬜️⬜️⬜️⬜️⬜️⬜️
+
+🔲🔲🔲🔲🔲🔲🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">L</characteristic>
           </characteristics>
         </profile>
@@ -115,11 +117,11 @@
             <constraint type="max" value="22000" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="4600-4623-a5a1-bb18" includeChildSelections="false"/>
           </constraints>
           <entryLinks>
-            <entryLink import="true" name="Grand Slam" hidden="false" id="b401-16e5-5bd2-b713" type="selectionEntry" targetId="4539-9f83-ed65-ede6"/>
-            <entryLink import="true" name="Tallboy" hidden="false" id="d1af-76e8-5897-7244" type="selectionEntry" targetId="67ed-0ff4-55f1-00b9"/>
+            <entryLink import="true" name="Bomba Grand Slam" hidden="false" id="b401-16e5-5bd2-b713" type="selectionEntry" targetId="4539-9f83-ed65-ede6"/>
+            <entryLink import="true" name="Bomba Tallboy" hidden="false" id="d1af-76e8-5897-7244" type="selectionEntry" targetId="67ed-0ff4-55f1-00b9"/>
           </entryLinks>
         </entryLink>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="10c7-839d-3500-319a" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="10c7-839d-3500-319a" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="Cargado" id="3172-0fd7-1467-5b85" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
@@ -202,7 +204,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
@@ -212,7 +214,7 @@
         <infoLink name="4x MG" id="b917-125c-e395-5b17" hidden="false" type="profile" targetId="3e37-3d53-0fa4-c813"/>
       </infoLinks>
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="aa02-672b-e329-75be" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="aa02-672b-e329-75be" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
       </entryLinks>
       <costs>
         <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
@@ -289,7 +291,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+2</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
@@ -375,7 +377,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
@@ -387,7 +389,7 @@
         <infoLink name="4x 20 mm" id="4ca2-bc00-f1eb-1bcc" hidden="false" type="profile" targetId="8913-5d6a-719b-b628"/>
       </infoLinks>
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="3ade-b4b0-112f-b9d7" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="3ade-b4b0-112f-b9d7" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
       </entryLinks>
       <costs>
         <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
@@ -464,7 +466,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
@@ -477,7 +479,7 @@
         <infoLink name="2x MG" id="6885-07f3-a4d3-83b4" hidden="false" type="profile" targetId="d129-6d57-c51b-40d8"/>
       </infoLinks>
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="bd27-fbcb-3f0f-e43e" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="bd27-fbcb-3f0f-e43e" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
       </entryLinks>
       <costs>
         <cost name="Libras" typeId="69ea-a3e3-b26d-4643" value="0"/>
@@ -557,7 +559,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">10</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️⬜️⬜️⬜️🔲🔲🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">M</characteristic>
           </characteristics>
         </profile>
@@ -569,7 +571,7 @@
         <infoLink name="Cargado" id="9b77-e215-7e0f-743c" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
       </infoLinks>
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="11fa-93cd-2784-2268" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="11fa-93cd-2784-2268" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
         <entryLink import="true" name="Carga de bombas" hidden="false" id="58a0-4e48-0504-74fa" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
           <constraints>
             <constraint type="max" value="4000" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="f2ec-ac3a-081e-2032" includeChildSelections="false"/>
@@ -655,7 +657,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">10</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️⬜️⬜️⬜️🔲🔲🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">M</characteristic>
           </characteristics>
         </profile>
@@ -667,7 +669,7 @@
         <infoLink name="Ligeramente Cargado" id="dc51-a01c-de55-35fa" hidden="false" type="profile" targetId="661d-bbbb-1c52-a136"/>
       </infoLinks>
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="8b4a-51ce-e845-5731" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="8b4a-51ce-e845-5731" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
         <entryLink import="true" name="Rocket Salvo" hidden="false" id="44d9-dd8c-c8cc-99aa" type="selectionEntry" targetId="67c5-9fb5-72b4-c74a"/>
       </entryLinks>
       <costs>
@@ -778,13 +780,13 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">8</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️⬜️⬜️🔲🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">M</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="5289-73a7-d28f-8ffa" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="5289-73a7-d28f-8ffa" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
         <entryLink import="true" name="Carga de bombas" hidden="false" id="382a-c206-cf77-1720" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
           <constraints>
             <constraint type="max" value="4000" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="f3d9-9bfe-71fe-61af" includeChildSelections="false"/>
@@ -912,7 +914,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+0</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">12</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️⬜️⬜️⬜️⬜️🔲🔲🔲🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">L</characteristic>
           </characteristics>
         </profile>
@@ -923,7 +925,7 @@
             <constraint type="max" value="4500" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="53c8-826f-5e3d-57fa"/>
           </constraints>
         </entryLink>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="aa64-2f9b-fe27-015f" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="aa64-2f9b-fe27-015f" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="Cargado" id="2cb7-b7a8-978b-ad12" hidden="false" type="profile" targetId="746b-be87-a266-7e78"/>
@@ -935,7 +937,7 @@
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Fairey Swordfish" hidden="false" id="31ba-32d5-6762-0fda">
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="ac12-6d8b-d016-dd5b" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="ac12-6d8b-d016-dd5b" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
         <entryLink import="true" name="Carga Pesada" hidden="false" id="1ebe-1f4b-04a6-58b3" type="selectionEntryGroup" targetId="f217-083f-a247-0525">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Torpedo 1600 lb" hidden="false" id="daa6-7781-f684-cb6c">
@@ -974,7 +976,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">4</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
@@ -989,7 +991,7 @@
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Bristol Blenheim IVL" hidden="false" id="e4b5-c82d-e9c1-bd63">
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="a30e-806f-4451-7cf7" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="a30e-806f-4451-7cf7" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
         <entryLink import="true" name="Carga de bombas" hidden="false" id="3fbf-1b2c-5375-0cc8" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
           <constraints>
             <constraint type="max" value="1000" field="8655-e2a1-2587-b84e" scope="parent" shared="true" id="cbb4-6c33-531d-cb43"/>
@@ -1016,7 +1018,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">7</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️⬜️🔲🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
@@ -1054,7 +1056,7 @@
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Hawker Hurricane Mk I" hidden="false" id="0769-cd63-9163-52c0">
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="7e20-ed3b-b3d2-7af6" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="7e20-ed3b-b3d2-7af6" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
         <entryLink import="true" name="Carga de bombas" hidden="false" id="a7e7-b59f-cc1d-850f" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
           <constraints>
             <constraint type="max" value="1000" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="675a-0aa0-ff3f-f07b" includeChildSelections="false"/>
@@ -1135,7 +1137,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-5</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
@@ -1150,7 +1152,7 @@
     </selectionEntry>
     <selectionEntry type="upgrade" import="true" name="Supermarine Spitfire Mk IX" hidden="false" id="3ca4-bf80-6b39-82aa">
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="dd75-891f-91d5-d675" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="dd75-891f-91d5-d675" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="2x 20 mm" id="5694-9f60-3613-3069" hidden="false" type="profile" targetId="7bfc-5348-3236-25d5"/>
@@ -1225,7 +1227,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+3</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+3</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
@@ -1240,7 +1242,7 @@
     </selectionEntry>
     <selectionEntry type="model" import="true" name="Supermarine Spitfire Mk I" hidden="false" id="078e-880c-5857-188e">
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="83a2-aa47-ab5a-a1cd" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="83a2-aa47-ab5a-a1cd" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
       </entryLinks>
       <infoLinks>
         <infoLink name="8x MG" id="f3e3-0b0e-2e72-30c8" hidden="false" type="profile" targetId="4de6-3b22-52db-c7e7"/>
@@ -1314,7 +1316,7 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">5</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
@@ -1338,13 +1340,13 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+2</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+1</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">7</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️⬜️🔲🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="272f-4bad-a340-9de5" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="272f-4bad-a340-9de5" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
         <entryLink import="true" name="Rocket Salvo" hidden="false" id="7563-37ad-5648-6e33" type="selectionEntry" targetId="67c5-9fb5-72b4-c74a"/>
         <entryLink import="true" name="Carga de bombas" hidden="false" id="8005-f7fd-00a3-f95e" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a" collapsible="true">
           <constraints>
@@ -1380,13 +1382,13 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+3</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+3</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">7</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️⬜️🔲🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">S</characteristic>
           </characteristics>
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="e041-0330-725e-f75c" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="e041-0330-725e-f75c" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
         <entryLink import="true" name="Rocket Salvo" hidden="false" id="0e37-e281-3b64-9741" type="selectionEntry" targetId="67c5-9fb5-72b4-c74a"/>
         <entryLink import="true" name="Carga de bombas" hidden="false" id="7597-1aa5-960c-5e2c" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
           <constraints>
@@ -1418,7 +1420,8 @@
             <characteristic name="Acc1" typeId="6d83-d537-888a-1447">+1</characteristic>
             <characteristic name="Acc2" typeId="1b5c-0f4d-4400-e430">+0</characteristic>
             <characteristic name="Dec" typeId="96f2-8bfa-0590-c9f6">-4</characteristic>
-            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">16</characteristic>
+            <characteristic name="Dmg. Pts" typeId="8a38-c97a-b31b-bf06">⬜️⬜️⬜️⬜️⬜️⬜️⬜️⬜️
+🔲🔲🔲🔲🔲🔲🔲🔲</characteristic>
             <characteristic name="Tamaño" typeId="c482-b339-6fde-618f">L</characteristic>
           </characteristics>
         </profile>
@@ -1454,7 +1457,7 @@
         </profile>
       </profiles>
       <entryLinks>
-        <entryLink import="true" name="Adiestramiento del Piloto" hidden="false" id="06f7-639d-421b-81d8" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
+        <entryLink import="true" name="Adiestramiento" hidden="false" id="06f7-639d-421b-81d8" type="selectionEntryGroup" targetId="367a-0175-d961-886a"/>
         <entryLink import="true" name="Carga de bombas" hidden="false" id="354b-88a4-e790-700a" type="selectionEntryGroup" targetId="8d45-3a71-2664-0d3a">
           <constraints>
             <constraint type="max" value="13000" field="69ea-a3e3-b26d-4643" scope="parent" shared="true" id="275c-2c3a-a60e-fe67" includeChildSelections="false"/>

@@ -17,7 +17,7 @@
         <profile name="Infantería" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="030b-5e75-38c1-2e7c">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Medio pelotón (unos 16 soldados)</characteristic>
           </characteristics>
         </profile>
@@ -39,7 +39,7 @@
         <profile name="Camión Transporte" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="0d69-97d8-8748-a614">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">2</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">3 a 5 vehículos</characteristic>
           </characteristics>
         </profile>
@@ -64,7 +64,7 @@
         <profile name="APC / Semioruga" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="41f0-ecd1-318e-36f4">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Sección o medio pelotón (2 vehículos)</characteristic>
           </characteristics>
         </profile>
@@ -89,7 +89,7 @@
         <profile name="Tanque" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="3af1-170e-af24-8a37">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Sección o medio pelotón (2 vehículos)</characteristic>
           </characteristics>
         </profile>
@@ -103,7 +103,7 @@
         <profile name="Bunkers" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="38b3-c631-55a1-ad5e">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">4</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">2 a 4 bunkers defendidos por unos 16 soldados</characteristic>
           </characteristics>
         </profile>
@@ -117,7 +117,7 @@
         <profile name="Vehículo AA sin blindaje" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="7017-1e3b-bc42-37a2">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">3</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Sección o medio pelotón (2 vehículos)</characteristic>
           </characteristics>
         </profile>
@@ -138,7 +138,7 @@
         <profile name="Vehículo AA blindado" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="1ae1-efac-062a-23b6">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">4</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Sección o medio pelotón (2 vehículos)</characteristic>
           </characteristics>
         </profile>
@@ -159,7 +159,7 @@
         <profile name="Cañones AA fijos o remolcados" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="8915-a2db-b84d-ad35">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">5</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Posición AA</characteristic>
           </characteristics>
         </profile>
@@ -180,7 +180,7 @@
         <profile name="Radar" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="2be7-a977-2624-c6ef">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero*</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">1</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Estación Radar</characteristic>
           </characteristics>
         </profile>
@@ -320,7 +320,7 @@
         <profile name="Barco" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="b239-b11a-f1e7-e80f">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">2</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Barco de remo, ligero</characteristic>
           </characteristics>
         </profile>
@@ -334,7 +334,7 @@
         <profile name="Lancha desembarco" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="a448-2eae-67b8-e2f2">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">4</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">LCA, LCVP</characteristic>
           </characteristics>
         </profile>
@@ -359,7 +359,7 @@
         <profile name="Patrullera" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="3126-8467-3c23-5c95">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Ligero</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">5</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">MTB, cañonera, etc...</characteristic>
           </characteristics>
         </profile>
@@ -376,7 +376,8 @@
         <profile name="Destructor" typeId="5886-8293-ad75-99c4" typeName="Objetivo Terrestre" hidden="false" id="218b-787a-c941-31a8">
           <characteristics>
             <characteristic name="Clase" typeId="02d4-600a-4e49-e21b">Medio</characteristic>
-            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">15</characteristic>
+            <characteristic name="DP" typeId="4c88-5e42-0ffd-d4ba">⬜️⬜️⬜️⬜️⬜️⬜️⬜️⬜️
+⬜️⬜️⬜️⬜️⬜️⬜️⬜️</characteristic>
             <characteristic name="Representa..." typeId="c869-9859-df36-b2b8">Destructor</characteristic>
           </characteristics>
         </profile>
